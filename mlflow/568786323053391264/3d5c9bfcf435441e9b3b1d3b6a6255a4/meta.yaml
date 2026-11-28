@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/3d5c9bfcf435441e9b3b1d3b6a6255a4/artifacts
+end_time: 1795895183002
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: 3d5c9bfcf435441e9b3b1d3b6a6255a4
+run_name: sedate-elk-168
+run_uuid: 3d5c9bfcf435441e9b3b1d3b6a6255a4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795895169068
+status: 3
+tags: []
+user_id: root

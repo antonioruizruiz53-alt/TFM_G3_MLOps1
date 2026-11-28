@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/d1fcbf3497e946959f1d0d2aa0dadd61/artifacts
+end_time: 1795895150152
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: d1fcbf3497e946959f1d0d2aa0dadd61
+run_name: dashing-pug-818
+run_uuid: d1fcbf3497e946959f1d0d2aa0dadd61
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795895146934
+status: 3
+tags: []
+user_id: root

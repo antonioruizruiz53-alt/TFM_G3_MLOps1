@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/337344042829068507/300b385a9d134b299f9f407a487a2d02/artifacts
+end_time: 1795895270217
+entry_point_name: ''
+experiment_id: '337344042829068507'
+lifecycle_stage: active
+run_id: 300b385a9d134b299f9f407a487a2d02
+run_name: smiling-mare-187
+run_uuid: 300b385a9d134b299f9f407a487a2d02
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795895263177
+status: 3
+tags: []
+user_id: root
